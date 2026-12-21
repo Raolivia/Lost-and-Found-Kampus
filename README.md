@@ -46,7 +46,12 @@ Lost-and-Found-Kampus/
 │   ├── User Persona.png
 │   ├── Use Case.png
 │   ├── Activity.png
-│   └── Class Diagram.png
+│   ├── Class Diagram.png
+│   ├── ADR.pdf
+│   ├── Architecture Style.pdf
+│   ├── C4 diagram.pdf
+│   ├── ERD.png
+│   └── C4 diagram.pdf
 ├── Dokumen/
 │   ├── SRS - LostFound Campus - Kelompok 6.pdf
 │   ├── Use Case Speficication - LostFound Campus - Kelompok 6.pdf
