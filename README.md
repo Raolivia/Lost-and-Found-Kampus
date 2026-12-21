@@ -50,7 +50,9 @@ Lost-and-Found-Kampus/
 ├── Dokumen/
 │   ├── SRS - LostFound Campus - Kelompok 6.pdf
 │   ├── Use Case Speficication - LostFound Campus - Kelompok 6.pdf
-│   └── RTM - LostFound Campus - Kelompok 6.pdf
+│   ├── RTM - LostFound Campus - Kelompok 6.pdf
+│   ├── 02_Kelompok6_LostFind.pdf
+│   └── APL A - KELOMPOK 6 - LOSTFIND CAMPUS.pdf
 └── README.md
 ```
 
